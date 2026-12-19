@@ -1,0 +1,1 @@
+#making everythign interact with each other. is the file that should be run to start the game properly.
