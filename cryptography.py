@@ -7,7 +7,11 @@ undercase_letters = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l',
 digits = [1,2,3,4,5,6,7,8,9,0]
 #actual functions 
 def baseplate():
-    #status: [incomplete, unverified, buggy, complete, verified]
+    #status: [incomplete, buggy, complete, verified]
+        #incomplete = not finished
+        #buggy = finished but has been verified to have bugs
+        #complete = finished and has not been verified to not have bugs
+        #verified = finished and has been verified to not have bugs.
     #credit: [who made the function]
     #description: [description of function]
     return "this is not supposed to be used"
@@ -38,7 +42,7 @@ def caesar(string, shift):
     return finish
 
 def vigenere(string, key):
-    #status: Unverified
+    #status: Complete
     #credit: Kerrwin Chua (Pabedety)
     #description: like caesar cipher but the shift for each character will change. If key = 123, then first char is shifted by 1, 2nd char shifted by 2, etc. if 2nd char was unrecognized, 3rd char shift by 3 still
     listed_string = list(string)
